@@ -123,7 +123,7 @@ const getBooksbyMonths = () => {
   for (let i = 1; i <= 12; i++){
     let currentVal = 0;
     if (months[i]) {
-      currentMonth = months[i];
+      currentMonth = months[i+1];
       currentVal = months[i];
       for (const month in months[i]) {
         const currentVal = month;        

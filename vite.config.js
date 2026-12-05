@@ -13,7 +13,6 @@ export default defineConfig(({ command }) => {
     build: {
       sourcemap: true,
       rollupOptions: {
-        assetsInlineLimit: 0,
         input: glob.sync('./src/*.html').map(normalizePath),
         output: {
           manualChunks(id) {

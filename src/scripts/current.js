@@ -3,8 +3,9 @@ import { Book} from "./add-new.js";
 import { uploadCurrentBooks } from "./main-slider.js";
 import { targetShelf } from "./book-shelf.js";
 import { getBook, renderLatest } from "./notes.js";
-import iconsUrl from '../img/icons.svg?url';
 export const currentContainer = document.querySelectorAll('.book-for-now');
+
+const iconsUrl = `${import.meta.env.BASE_URL}img/icons.svg`;
 
 const progressWrapper = document.querySelector('.progress-modal'),
     progressForm = progressWrapper.querySelector('.progress-form'),

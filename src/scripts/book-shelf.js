@@ -1,7 +1,9 @@
 import { storage } from "./storage.js";
 import { Book } from "./add-new.js";
 import { getAllCurrents } from "./current.js";
-import iconsUrl from '../img/icons.svg?url';
+
+const iconsUrl = `${import.meta.env.BASE_URL}img/icons.svg`;
+
 
 export const queueList = document.querySelector('.collection-plans-list');
 
@@ -31,7 +33,7 @@ const addActions = (book, card, item) => {
         
                 <button class="menu__item menu__item--add" type="button" data-action="queue-add" ${inQueue ? "disabled" : ""} >
                     <svg class="icon">
-                        <use href="./img/icons.svg#icon-plus" />
+                        <use href="${iconsUrl}#icon-plus" />
                     </svg>Додати в чергу
                 </button>
         
@@ -39,7 +41,7 @@ const addActions = (book, card, item) => {
                 data-action="queue-remove" ${inQueue ? "" : "disabled"})}>
                         
                 <svg class="icon">
-                        <use href="./img/icons.svg#icon-minus" />
+                        <use href="${iconsUrl}#icon-minus" />
                     </svg>Видалити з черги
                 </button>
         
@@ -47,7 +49,7 @@ const addActions = (book, card, item) => {
         
                 <button class="menu__item menu__item--danger" type="button" data-action="delete">
                     <svg class="icon">
-                        <use href="./img/icons.svg#icon-trash" />
+                        <use href="${iconsUrl}#icon-trash" />
                     </svg>Видалити
                 </button>
             </div>
