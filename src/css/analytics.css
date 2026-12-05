@@ -63,6 +63,7 @@
 .time-plan td{
     padding: 7px;
     text-align: center;
+    font-size: 12px;
 }
 .time-plan tr td:first-child{
     text-align-last: left;
@@ -110,6 +111,9 @@
     }
     .analytics-list{
         gap: 16px;
+    }
+    .time-plan td{
+        font-size: 16px;
     }
 }
 @media screen and (min-width: 1200px) {

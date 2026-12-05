@@ -20,6 +20,10 @@ let request = "";
 
 document.addEventListener('DOMContentLoaded', (event) => {
     
+    if (!storage.target) {
+        document.querySelector('.targets').classList.toggle('active');
+    }
+
     shelves.forEach((elem) => {
         if (elem.classList.value.includes('already')) {
             storage.upload(elem);
@@ -48,14 +52,10 @@ document.addEventListener('DOMContentLoaded', (event) => {
     readedOrNot();
 })
 
-if (!storage.target) {
-    document.querySelector('.targets').classList.toggle('active');
-} else {
-    document.querySelector('.user-analytics').addEventListener('click', (event) => {
-        document.querySelector('.targets').classList.toggle('active');
-    })
-}
 
+document.querySelector('.user-analytics').addEventListener('click', (event) => {
+    document.querySelector('.targets').classList.toggle('active');
+})
 
 
 formNew.addEventListener('input', async (event) => {

@@ -29,7 +29,7 @@ document.querySelector('.avg-speed').textContent = totalTime;
 
 
 let target = storage.target.target;
-remain = target - done;
+remain = target ? target - done : 0;
 
 document.querySelector('.current-remain').textContent = remain;
 document.querySelector('.current-forecast').textContent = `Щоб встигнути, потрібно ${remain}`;
