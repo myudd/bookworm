@@ -83,12 +83,12 @@ export const readedOrNot = () => {
 
             fullWeek[today].classList.add('done');
             if (strikeDays > 0) {
-                for (let i = today; i >= strikeDays; i--){                    
-                    fullWeek[i].classList.add('done');
+                for (let i = today; i > today - strikeDays && i >= 0; i--){  
+                    if (fullWeek[i]) {
+                        fullWeek[i].classList.add('done');
+                    }
                 }
-            } else if (storage.hasReadToday()){
-                fullWeek[today].classList.add('done');
-            }
+            } 
         }
         
     })
