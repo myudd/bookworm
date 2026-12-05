@@ -36,8 +36,9 @@ const calendar = new Calendar('#calendar',
         enableCollapse: true,
         enableJumpToSelectedDate: true,
         onClickDate(self) {
-            selectedDates = [...self.context.selectedDates]; // v3
+            selectedDates = [...self.context.selectedDates];
             dateHidden.value = selectedDates.join(', ');
+            data.dates = dateHidden.value;
         }
     }
 );
@@ -47,6 +48,7 @@ export const addDetails = async (book) => {
     searchSuggestions.classList.remove('active');
     additionalForm.classList.add('active');
     
+    const elem = new Book(book);
     title.value = book.title;
     author.value = book.authors;
 
@@ -149,7 +151,6 @@ additionalForm.addEventListener('change', (event) => {
     data.author = author.value;
     data.rating = rating.value;
     data.currentPage = +pages.value || 0;
-    data.dates = dateHidden.value;
 
 
 })

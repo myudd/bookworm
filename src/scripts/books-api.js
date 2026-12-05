@@ -27,7 +27,7 @@ export const booksAPI = async (searchTerms) => {
                 maxResults: limit,
                 key: myApiKey,
             },
-            timeout: 5000,
+            timeout: 10000,
         });
         if (data?.items?.length > 0) {
             
@@ -54,7 +54,7 @@ export const booksAPI = async (searchTerms) => {
                 limit,
                 lang: 'uk',
         },
-        timeout: 5000,
+        timeout: 10000,
         });
         if (data?.docs?.length > 0) {            
         return {
@@ -65,7 +65,7 @@ export const booksAPI = async (searchTerms) => {
             category: doc.category ?? [],
             year: doc.year,
             publisher: doc.publisher ?? "Невідомий видавець",
-            pages: doc.pages,
+            pages: doc.pages ?? 0,
             cover: doc.cover_i
                 ? `https://covers.openlibrary.org/b/id/${doc.cover_i}-M.jpg`
                 : undefined,
