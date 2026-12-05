@@ -45,12 +45,12 @@ export const getAllCurrents = () => {
                 `<div class="current-slides-btns form-btns">
                     <button type="button" class="current-prev-slide">
                         <svg width="15" height="15">
-                            <use href="/img/icons.svg#icon-chevron-left"></use>
+                            <use href="../img/icons.svg#icon-chevron-left"></use>
                         </svg>   
                     </button>
                     <button type="button" class="current-next-slide">
                         <svg width="15" height="15">
-                            <use href="/img/icons.svg#icon-chevron-right"></use>
+                            <use href="../img/icons.svg#icon-chevron-right"></use>
                         </svg>
                     </button>
                 </div>`

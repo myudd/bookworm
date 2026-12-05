@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const myApiKey = "AIzaSyCDC7rOg2nzgiS6O0J8eG9pc-7OPMw5n7M";
+const myApiKey = "AIzaSyCT6ezwqvlDlaa5lbd3glF9AwbcUr-m0Ls";
 export const limit = 20;
 export const protocolChange = (url) => {
     return url ? url.replace(/^http:\/\//, 'https://') : url;
