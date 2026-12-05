@@ -2,6 +2,9 @@ import axios from 'axios';
 
 const myApiKey = "AIzaSyCDC7rOg2nzgiS6O0J8eG9pc-7OPMw5n7M";
 export const limit = 20;
+export const protocolChange = (url) => {
+    return url ? url.replace(/^http:\/\//, 'https://') : url;
+}
 const sources = [
   {
     name: 'api1',
@@ -39,7 +42,7 @@ export const booksAPI = async (searchTerms) => {
                 publisher: volumeInfo.publisher ?? "Невідомий видавець",
                 authors: volumeInfo.authors ?? "Невідомий автор",
                 year: volumeInfo.publishedDate?.slice(0, 4),
-                cover: volumeInfo.imageLinks?.thumbnail ?? "",
+                cover: protocolChange(volumeInfo.imageLinks?.thumbnail) ?? "",
                 pages: volumeInfo.pageCount ?? 0,
                 })),
             };
@@ -68,7 +71,7 @@ export const booksAPI = async (searchTerms) => {
             pages: doc.pages ?? 0,
             cover: doc.cover_i
                 ? `https://covers.openlibrary.org/b/id/${doc.cover_i}-M.jpg`
-                : undefined,
+                : "",
             })), 
         };
     }

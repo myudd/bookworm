@@ -33,8 +33,8 @@ targets.addEventListener('click', (event) => {
     if (event.target.closest('.add-book-close')) {
         const target = storage.getTarget();
 
-        if (target) {
-            document.querySelector('.targets').classList.toggle('active');
+        if (target.target) {
+            document.querySelector('.targets').classList.remove('active');
         } else {
             alert('Упс! Схоже Ви не вказали ціль')
         }
