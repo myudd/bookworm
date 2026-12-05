@@ -3,6 +3,7 @@ import LocalStorage, { storage, books } from "./storage.js";
 import { shelf, shelves, targetShelf, queueList } from "./book-shelf.js";
 import { addDetails, searchSuggestions } from "./form-details.js";
 import { addCurrent, removeCurrent } from "./current.js";
+import iconsUrl from '../img/icons.svg?url';
 export const nowBlocks = document.querySelectorAll('.book-for-now');
 export const queueWantto = document.querySelector('.want-to-read-shelf');
 export const queueWrap = document.querySelector('.plans-to-read');

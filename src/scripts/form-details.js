@@ -90,13 +90,13 @@ additionalForm.addEventListener('submit', async (event) => {
         try {
             storage.books.map(book => {
                 if (book.title === data.title) {
-                    book.dates = data.dates;
-                    book.rating = data.rating;
+                    book.dates = data.dates.length > 0 ? data.dates : dateHidden.value;;
+                    book.rating = +data.rating;
                     if (+book.pages !== +data.pages) {
-                        book.pages = data.pages;
+                        book.pages = +data.pages;
                         book.done = false;
                     } else {
-                        book.pages = book.pages;
+                        book.pages = +book.pages;
                         book.done = true;
 
                     }
@@ -136,6 +136,7 @@ additionalForm.addEventListener('change', (event) => {
         } else {
             calendar.set({ disableAllDates: false }, keepDate);
             data.done = true;
+            data.current = false;
             
         }
     }
@@ -151,7 +152,7 @@ additionalForm.addEventListener('change', (event) => {
     }
     data.title = title.value;
     data.author = author.value;
-    data.rating = rating.value;
+    data.rating = +rating.value;
     data.currentPage = +pages.value || 0;
 
 

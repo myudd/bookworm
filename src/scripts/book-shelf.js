@@ -1,6 +1,7 @@
 import { storage } from "./storage.js";
 import { Book } from "./add-new.js";
 import { getAllCurrents } from "./current.js";
+import iconsUrl from '../img/icons.svg?url';
 
 export const queueList = document.querySelector('.collection-plans-list');
 
