@@ -30,7 +30,7 @@ const addActions = (book, card, item) => {
         
                 <button class="menu__item menu__item--add" type="button" data-action="queue-add" ${inQueue ? "disabled" : ""} >
                     <svg class="icon">
-                        <use href="./../img/icons.svg#icon-plus" />
+                        <use href="/img/icons.svg#icon-plus" />
                     </svg>Додати в чергу
                 </button>
         
@@ -38,7 +38,7 @@ const addActions = (book, card, item) => {
                 data-action="queue-remove" ${inQueue ? "" : "disabled"})}>
                         
                 <svg class="icon">
-                        <use href="./../img/icons.svg#icon-minus" />
+                        <use href="/img/icons.svg#icon-minus" />
                     </svg>Видалити з черги
                 </button>
         
@@ -46,7 +46,7 @@ const addActions = (book, card, item) => {
         
                 <button class="menu__item menu__item--danger" type="button" data-action="delete">
                     <svg class="icon">
-                        <use href="./../img/icons.svg#icon-trash" />
+                        <use href="/img/icons.svg#icon-trash" />
                     </svg>Видалити
                 </button>
             </div>

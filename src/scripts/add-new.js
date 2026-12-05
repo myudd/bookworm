@@ -42,13 +42,13 @@ export class Book {
         this.markup = `<li class="book-item" data-pages=${this.pages} data-is-current="${this.current}" data-is-done="${this.done}" data-done-month="${this.doneMonth}" data-title="${this.title}" data-category="${this.category}">
         <label for="${this.title}-book-heart" class="book-heart">
             <svg width="20" height="20">
-                <use href="./img/icons.svg#icon-heart"></use>
+                <use href="/img/icons.svg#icon-heart"></use>
             </svg> 
             <input type="checkbox" class="heart-check" id="${this.title}-book-heart" >
         </label> 
         <label for="${this.title}-book-clock" class="book-clock" title="Читаю зараз">
             <svg width="20" height="20">
-                <use href="./img/icons.svg#icon-clock"></use>
+                <use href="/img/icons.svg#icon-clock"></use>
             </svg> 
             <input type="checkbox" class="clock-check" id="${this.title}-book-clock" >
         </label>   

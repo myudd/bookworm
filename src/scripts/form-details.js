@@ -6,6 +6,7 @@ import 'vanilla-calendar-pro/styles/weeks.css';
 import { Book } from './add-new.js';
 import { targetShelf } from './book-shelf.js';
 import { storage } from './storage.js';
+import { uploadCurrentSlides } from './main-slider.js';
 
 export const searchSuggestions = document.querySelector('.search-suggestions');
 export const modalAddNew = document.querySelector('.modal-add-new');
@@ -47,7 +48,7 @@ export const addDetails = async (book) => {
     addForm.classList.remove('active');
     searchSuggestions.classList.remove('active');
     additionalForm.classList.add('active');
-    
+
     const elem = new Book(book);
     title.value = book.title;
     author.value = book.authors;
@@ -117,6 +118,7 @@ additionalForm.addEventListener('submit', async (event) => {
     }
 
     modalAddNew.classList.remove('active');
+    uploadCurrentSlides(2);
     additionalForm.reset();
     addForm.reset();
     dateHidden.value = '';
