@@ -232,7 +232,6 @@ export class Book {
     }
 
 }
-
 searchSuggestions.addEventListener('click', (event) => {
     const elem = event.target.closest('.search-book-item');
     if (!elem) return;

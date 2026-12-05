@@ -74,7 +74,6 @@ export const renderLatest = () => {
             prognoseMsg = "Схоже, у цієї книги немає даних про сторінки"
         }
     }
-    
 
     titlePrognose.textContent = `Завершите "${current.title}"`;
     dateEndPrognose.textContent = `${futureDate}`;

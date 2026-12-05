@@ -9,8 +9,6 @@ const year = date.getFullYear(),
     speedCount = document.querySelector('#pages-target');
 document.querySelector('.current-year').innerHTML = year;
 
-
-
 targetForm.addEventListener('submit', (event) => {
         event.preventDefault();
         const target = +targetCount.value.trim();

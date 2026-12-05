@@ -57,7 +57,6 @@ document.querySelector('.user-analytics').addEventListener('click', (event) => {
     document.querySelector('.targets').classList.toggle('active');
 })
 
-
 formNew.addEventListener('input', async (event) => {
     const titleInput = formNew.elements.title;
     let request = titleInput.value.trim().toLowerCase();
@@ -129,7 +128,6 @@ document.querySelector('.add-book').addEventListener('click', (event) => {
     modalAddNew.classList.toggle('active');
     document.querySelector('.form-add-new').classList.toggle('active');
 })
-
 
 document.querySelector('body').addEventListener('click', (event) => {
     slider(event, storage.getSlides('slide'));
