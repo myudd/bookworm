@@ -54,7 +54,7 @@ export const addDetails = async (book) => {
     author.value = book.authors;
 
     if (!additionalForm.elements.reading.checked) {
-        pages.value = book.pages;
+        pages.value = +book.pages;
         pages.setAttribute('disabled', true);
         const pagesCount = book.pages.toString();
         document.querySelector('.all-pages').textContent = `Прочитано всю книжку: ${book.pages} 
@@ -90,10 +90,10 @@ additionalForm.addEventListener('submit', async (event) => {
         try {
             storage.books.map(book => {
                 if (book.title === data.title) {
-                    book.dates = data.dates.length > 0 ? data.dates : dateHidden.value;;
+                    book.dates = data.dates.length > 0 ? data.dates : dateHidden.value;
                     book.rating = +data.rating;
-                    if (+book.pages !== +data.pages) {
-                        book.pages = +data.pages;
+                    if (additionalForm.elements.reading.checked) {
+                        book.pages = +pages.value;
                         book.done = false;
                     } else {
                         book.pages = +book.pages;
