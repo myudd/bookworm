@@ -20,8 +20,8 @@ let request = "";
 
 document.addEventListener('DOMContentLoaded', (event) => {
     
-    if (!storage.target) {
-        document.querySelector('.targets').classList.toggle('active');
+    if (!storage.target.target) {
+        document.querySelector('.targets').classList.add('active');
     }
 
     shelves.forEach((elem) => {
